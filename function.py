@@ -363,8 +363,8 @@ class APILogAnalyzer:
 
         total_cost = total_request_cost + total_execution_cost + total_memory_cost
 
-        # Simple optimization potential (could be enhanced)
-        optimization_potential = total_cost * 0.1  # Assume 10% optimization potential
+        # Simple optimization potential
+        optimization_potential = total_cost * 0.1
 
         return {
             "total_cost_usd": round(total_cost, 4),
